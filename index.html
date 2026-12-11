@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brote: huertos urbanos y kits de cultivo para balcones, terrazas y patios.">
+  <title>Brote | Huertos urbanos para tu balcón</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <!-- CABECERA -->
+  <header class="cabecera" id="inicio">
+    <div class="cabecera__barra">
+      <a class="marca" href="#inicio" aria-label="Brote, ir al inicio">
+        <img src="assets/img/logo.png" alt="Logotipo de Brote: una hoja verde brotando de una maceta" width="48" height="48">
+        <span class="marca__nombre">Brote</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-boton" aria-label="Abrir o cerrar el menú">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="menu" aria-label="Menú principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#presentacion">Quiénes somos</a></li>
+          <li><a href="#video">Vídeo</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="hero" style="background-image: url('assets/img/cabecera.png');">
+      <div class="hero__contenido">
+        <p class="hero__etiqueta">Huertos urbanos · Kits de cultivo</p>
+        <h1>Cultiva tu propio huerto, aunque solo tengas un balcón</h1>
+        <p class="hero__texto">Kits listos para plantar, guías sencillas y asesoramiento para que cosechar en casa sea fácil.</p>
+        <a class="boton" href="#contacto">¡Quiero mi kit de huerto!</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- PRESENTACIÓN -->
+    <section class="seccion" id="presentacion">
+      <h2>Quiénes somos</h2>
+      <div class="presentacion">
+        <div class="presentacion__texto">
+          <p><strong>Brote</strong> es un proyecto de huertos urbanos pensado para personas que viven en la ciudad y quieren comer mejor, reducir su huella ambiental y reconectar con la naturaleza.</p>
+          <p>Diseñamos kits de cultivo con tierra, semillas ecológicas y macetas reutilizadas, acompañados de una guía paso a paso. Nuestro público: jóvenes y familias urbanas de 20 a 45 años con poco espacio y ganas de aprender.</p>
+          <ul class="ventajas">
+            <li>🌱 Semillas ecológicas de temporada</li>
+            <li>♻️ Envases reciclados y reutilizables</li>
+            <li>📘 Guía de cultivo para principiantes</li>
+          </ul>
+        </div>
+        <figure class="presentacion__imagen">
+          <img src="assets/img/huerto.png" alt="Ilustración de un balcón con macetas de tomates, lechugas y albahaca" loading="lazy">
+          <figcaption>Un balcón puede ser un huerto.</figcaption>
+        </figure>
+      </div>
+      <p class="centrado"><a class="boton boton--secundario" href="#contacto">Empieza hoy</a></p>
+    </section>
+
+    <!-- VÍDEO Y SONIDO -->
+    <section class="seccion seccion--clara" id="video">
+      <h2>Mira cómo funciona</h2>
+      <div class="multimedia">
+        <video controls preload="metadata" poster="assets/img/poster.png" width="640" height="360">
+          <source src="assets/video/brote.mp4" type="video/mp4">
+          Tu navegador no admite vídeo HTML5.
+        </video>
+        <div class="audio">
+          <h3>Ambiente de huerto</h3>
+          <p>Pulsa play si quieres escuchar la música de fondo del proyecto (no se reproduce sola).</p>
+          <audio controls preload="none">
+            <source src="assets/audio/ambiente.mp3" type="audio/mpeg">
+            Tu navegador no admite audio HTML5.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- LLAMADA A LA ACCIÓN / CONTACTO -->
+    <section class="seccion cta" id="contacto">
+      <h2>¿Hablamos?</h2>
+      <p>Escríbenos y te ayudamos a elegir el kit ideal para tu espacio.</p>
+      <a class="boton" href="mailto:hola@brote-ejemplo.com">Escribir a Brote</a>
+      <p class="nota">Proyecto ficticio con fines académicos.</p>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <p>© 2026 Brote · Proyecto académico de Marketing Digital</p>
+    <p>
+      <a href="#inicio">Volver arriba</a> ·
+      <a href="#presentacion">Quiénes somos</a> ·
+      <a href="#contacto">Contacto</a>
+    </p>
+  </footer>
+
+</body>
+</html>
